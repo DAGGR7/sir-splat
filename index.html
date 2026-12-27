@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sir Splat</title>
+<meta name="description" content="Sir Splat is a top-down arcade sword game. A tiny knight with a giant sword clears castle cellars full of 18 kinds of blob, each with its own trick: some stun, some pounce, some explode if you hit them at the wrong moment, and some fuse into bosses. 18 floors, an endless night mode, hidden badges and unlockable tools.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="A tiny knight with a giant sword in a cellar full of blobs. Drag to walk and tap to swing, or use the mouse, or the arrow keys and Space."></canvas>
+<div id="hud" hidden><button id="pause" data-a="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button><p id="count"><span id="purse"><svg viewBox="0 0 24 24" class="coin" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 9a6 6 0 0 1 6-3"/></svg><i id="coins"></i></span><b id="left"></b><span id="unit"></span></p><div id="items"></div></div>
+<div id="logo" hidden><h1>Sir Splat</h1><p></p></div>
+<div id="hype" aria-hidden="true"><b></b><span></span><i></i></div>
+<p id="tip" aria-live="polite"></p>
+<p id="cheer" aria-live="polite"></p>
+<p id="badge" aria-live="polite"></p>
+<section id="sheet" role="dialog" aria-modal="true" hidden></section>
+<div id="fade"></div>
+<script src="game.js"></script>
+</body>
+</html>
